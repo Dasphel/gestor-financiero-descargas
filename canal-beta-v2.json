@@ -1,9 +1,9 @@
 {
   "esquema": 1,
   "canal": "beta",
-  "disponible": false,
-  "version": null,
-  "sha256": null,
-  "tamano": null,
-  "firma": "hs6qyHGdXw8D10ddhQg/1ME5fBDVPLzN2l7sJSRnUyTqBH1ZcqE9BBCxodEXaV/8NG8dNp6BHTY+ZwY0+g8TDQ=="
+  "disponible": true,
+  "version": "0.1.6",
+  "sha256": "c6be0394fe92115654f7588a00c8ff3246c591a9ed994ee3525b197bb637ab98",
+  "tamano": 34152126,
+  "firma": "sHyYoPwwGtv+Fyo62QtPiLA030NOcsAR2QYCRPMLZtchQgvGPTsoUz+nyjLa4IjF7Zre8/auM/wzRKi6u+MkDQ=="
 }
