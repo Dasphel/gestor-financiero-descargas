@@ -2,5 +2,8 @@
   "esquema": 1,
   "canal": "beta",
   "disponible": false,
-  "version": null
+  "version": null,
+  "sha256": null,
+  "tamano": null,
+  "firma": "ODuvKduZ3wp6YR8GePs3LdhBOB0cY36+Ao/Mg7JlnDml5MUa7ct4fZ361zMIDRWRSfeAtchZp0GQTkbm03rLCg=="
 }
